@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="HiPaul06 Profile Card (Dark)">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131924"/>
+      <stop offset="55%" stop-color="#0e131b"/>
+      <stop offset="100%" stop-color="#0b0f15"/>
+    </linearGradient>
+    <radialGradient id="glow-indigo" cx="78%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-teal" cx="62%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="dots-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.14"/>
+    </pattern>
+    <linearGradient id="dot-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="dot-mask">
+      <rect width="840" height="220" fill="url(#dot-fade)"/>
+    </mask>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="838" height="218" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="838" height="218" rx="16" fill="url(#bg-dark)"/>
+    <rect width="840" height="220" fill="url(#glow-indigo)"/>
+    <rect width="840" height="220" fill="url(#glow-teal)"/>
+    <rect width="840" height="220" fill="url(#dots-dark)" mask="url(#dot-mask)"/>
+
+    <!-- Top subtle accent bar -->
+    <rect x="44" y="1" width="96" height="2.5" rx="1.25" fill="url(#accent-line)"/>
+
+    <!-- Eyebrow handle -->
+    <circle cx="50" cy="48" r="3.5" fill="#2dd4bf"/>
+    <text x="63" y="52.5" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="1.8">HIPAUL06</text>
+
+    <!-- Main headline -->
+    <text x="44" y="102" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Hi, I'm Paul.</text>
+
+    <!-- Understated 1-line description -->
+    <text x="44" y="133" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Building whatever sparks curiosity — frontend, backend, and small tools.</text>
+
+    <!-- Minimal pill tags -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">
+      <rect x="44" y="158" width="82" height="26" rx="13" fill="#1e293b" fill-opacity="0.65" stroke="#334155" stroke-width="1"/>
+      <text x="85" y="175" fill="#cbd5e1">Frontend</text>
+
+      <rect x="135" y="158" width="80" height="26" rx="13" fill="#1e293b" fill-opacity="0.65" stroke="#334155" stroke-width="1"/>
+      <text x="175" y="175" fill="#cbd5e1">Backend</text>
+
+      <rect x="224" y="158" width="102" height="26" rx="13" fill="#1e293b" fill-opacity="0.65" stroke="#334155" stroke-width="1"/>
+      <text x="275" y="175" fill="#cbd5e1">Side Projects</text>
+
+      <rect x="335" y="158" width="76" height="26" rx="13" fill="#1e293b" fill-opacity="0.65" stroke="#334155" stroke-width="1"/>
+      <text x="373" y="175" fill="#cbd5e1">Tooling</text>
+    </g>
+
+    <!-- Right minimalist layered UI + Systems illustration -->
+    <g>
+      <!-- Back card (Backend / API layer) -->
+      <rect x="614" y="34" width="182" height="112" rx="12" fill="#161f2e" fill-opacity="0.88" stroke="#2d3a4f" stroke-width="1"/>
+      <line x1="632" y1="56" x2="674" y2="56" stroke="#818cf8" stroke-width="3" stroke-linecap="round"/>
+      <line x1="684" y1="56" x2="736" y2="56" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+      <line x1="632" y1="74" x2="710" y2="74" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+      <line x1="720" y1="74" x2="770" y2="74" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+      <line x1="632" y1="92" x2="692" y2="92" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+      <line x1="702" y1="92" x2="754" y2="92" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Front card (Frontend / Window layer) -->
+      <rect x="568" y="72" width="194" height="114" rx="12" fill="#0f172a" fill-opacity="0.94" stroke="#334155" stroke-width="1"/>
+      <line x1="568" y1="96" x2="762" y2="96" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="584" cy="84" r="3" fill="#475569"/>
+      <circle cx="595" cy="84" r="3" fill="#475569"/>
+      <circle cx="606" cy="84" r="3" fill="#475569"/>
+
+      <!-- Abstract clean UI blocks -->
+      <rect x="584" y="110" width="54" height="58" rx="6" fill="#1e293b" fill-opacity="0.75"/>
+      <rect x="648" y="110" width="98" height="24" rx="6" fill="url(#accent-line)" fill-opacity="0.24" stroke="#6366f1" stroke-opacity="0.4" stroke-width="1"/>
+      <rect x="648" y="142" width="60" height="10" rx="5" fill="#334155"/>
+      <rect x="648" y="158" width="84" height="10" rx="5" fill="#1e293b"/>
+
+      <!-- Minimal connector nodes -->
+      <circle cx="762" cy="128" r="4" fill="#2dd4bf"/>
+      <circle cx="796" cy="90" r="4" fill="#818cf8"/>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="838" height="218" rx="16" fill="none" stroke="#263042" stroke-width="1"/>
+</svg>
