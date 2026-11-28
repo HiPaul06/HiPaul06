@@ -47,24 +47,25 @@
     <text x="63" y="52.5" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">HIPAUL06</text>
 
     <!-- Main headline -->
-    <text x="44" y="102" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Hi, I'm Paul.</text>
+    <text x="44" y="96" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Hi, I'm Paul.</text>
 
-    <!-- Understated 1-line description -->
-    <text x="44" y="133" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Building whatever sparks curiosity — frontend, backend, and small tools.</text>
+    <!-- Understated 2-line description (generous margin from right artwork) -->
+    <text x="44" y="124" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Building whatever sparks curiosity.</text>
+    <text x="44" y="145" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Frontend, backend, and ideas in between.</text>
 
     <!-- Minimal pill tags -->
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle">
-      <rect x="44" y="158" width="82" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <text x="85" y="175" fill="#334155">Frontend</text>
+      <rect x="44" y="168" width="82" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="85" y="185" fill="#334155">Frontend</text>
 
-      <rect x="135" y="158" width="80" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <text x="175" y="175" fill="#334155">Backend</text>
+      <rect x="135" y="168" width="80" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="175" y="185" fill="#334155">Backend</text>
 
-      <rect x="224" y="158" width="102" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <text x="275" y="175" fill="#334155">Side Projects</text>
+      <rect x="224" y="168" width="102" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="275" y="185" fill="#334155">Side Projects</text>
 
-      <rect x="335" y="158" width="76" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <text x="373" y="175" fill="#334155">Tooling</text>
+      <rect x="335" y="168" width="76" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="373" y="185" fill="#334155">Tooling</text>
     </g>
 
     <!-- Right minimalist layered UI + Systems illustration -->
